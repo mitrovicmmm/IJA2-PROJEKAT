@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Apple Boutique - Welcome</title>
+        <link rel="stylesheet" href="style/style.css">
+        <link rel="icon" href="images/logo.png">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    </head>
+
+    
+    <body>
+
+        <div class="header">
+
+            <div class="name">
+                <h1>AppleBoutique</h1>
+            </div>
+
+            <div class="nav">
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#">Pocetna</a></li>
+                    <li class="nav-item"><a href="./pages/proizvodi.html">Proizvodi</a></li>
+                    <li class="nav-item"><a href="./pages/kontakti.html">Kontakti</a></li>
+                </ul>
+            </div>
+            
+        </div>
+        <div class="body">
+            <div class="about">
+                <div class="select-item">
+                    <div class="item" onmousedown="ispis(1)"><h2>iPhone</h2></div>
+                    <div class="item" onclick="ispis(2)"><h2>iPad</h2></div>
+                    <div class="item" onclick="ispis(3)"><h2>MacBook</h2></div>
+                </div>
+                <div class="about-item">
+                    <p id="opis_proizvoda">Pritisnite na naziv proizvoda da vidite podatke o njemu 🙂</p>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
